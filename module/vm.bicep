@@ -53,7 +53,7 @@ resource myStorage 'Microsoft.Storage/storageAccounts@2025-08-01' = {
   kind: 'StorageV2'
 }
 
-resource myPIP 'Microsoft.Network/publicIPAddresses@2025-05-01' = {
+resource myPIP 'Microsoft.Network/publicIPAddresses@2025-09-01' = {
   name: pipName
   location:location
   properties: {
