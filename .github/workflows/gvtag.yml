@@ -18,6 +18,6 @@ jobs:
       with:
         fetch-depth: 0
     - name: Tag the repo
-      uses: MKTHEPLUGG/gitversion-tag-action@v7.0.8
+      uses: MKTHEPLUGG/gitversion-tag-action@v7.0.9
       with:
         configFilePath: gitversion.yml
